@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <title>Bookmark — Simple Bookmark Manager</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <img src="./images/logo-bookmark.svg" alt="Bookmark logo" class="logo">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation">
+          <img src="./images/icon-hamburger.svg" alt="menu">
+        </button>
+        <nav class="nav" id="primary-navigation">
+          <ul class="nav-list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a class="btn btn-ghost" href="#">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-panel">
+        <button class="mobile-close" aria-label="Close menu">
+          <img src="./images/icon-close.svg" alt="Close">
+        </button>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <ul class="mobile-nav-list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a class="btn btn-primary" href="#">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1>Simple Bookmark Manager</h1>
+            <p>Organize your favourite websites and access them instantly from any device.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#">Get it on Chrome</a>
+              <a class="btn btn-outline" href="#">Get it on Firefox</a>
+            </div>
+          </div>
+          <div class="hero-illustration">
+            <img src="./images/illustration-hero.svg" alt="Illustration of app" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features container">
+        <h2 class="section-title">Features</h2>
+        <p class="section-sub">Our aim is to make it quick and easy for you to access your favourite websites.</p>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <img src="./images/illustration-features-tab-1.svg" alt="tab" class="feature-illustration">
+            <h3>Simple Bookmarking</h3>
+            <p>Bookmark in one click. Organize your bookmarks however you like with our drag-and-drop interface.</p>
+            <a class="more" href="#">More Info</a>
+          </article>
+
+          <article class="feature">
+            <img src="./images/illustration-features-tab-2.svg" alt="search" class="feature-illustration">
+            <h3>Speedy Searching</h3>
+            <p>Our powerful search feature helps you find saved sites in no time without trawling through lists.</p>
+            <a class="more" href="#">More Info</a>
+          </article>
+
+          <article class="feature">
+            <img src="./images/illustration-features-tab-3.svg" alt="share" class="feature-illustration">
+            <h3>Easy Sharing</h3>
+            <p>Easily share your bookmarks and collections with others via a shareable link.</p>
+            <a class="more" href="#">More Info</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="extensions container">
+        <h2 class="section-title">Download the extension</h2>
+        <p class="section-sub">We’ve got more browsers in the pipeline. Please let us know which you’d like us to prioritize.</p>
+
+        <div class="extensions-grid">
+          <div class="ext-card">
+            <img src="./images/logo-chrome.svg" alt="Chrome logo">
+            <h4>Add to Chrome</h4>
+            <p>Minimum version 62</p>
+            <a class="btn btn-primary" href="#">Add & Install Extension</a>
+          </div>
+
+          <div class="ext-card">
+            <img src="./images/logo-firefox.svg" alt="Firefox logo">
+            <h4>Add to Firefox</h4>
+            <p>Minimum version 55</p>
+            <a class="btn btn-primary" href="#">Add & Install Extension</a>
+          </div>
+
+          <div class="ext-card">
+            <img src="./images/logo-opera.svg" alt="Opera logo">
+            <h4>Add to Opera</h4>
+            <p>Minimum version 46</p>
+            <a class="btn btn-primary" href="#">Add & Install Extension</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Here are some of our FAQs. If you have any other questions please email us.</p>
+
+        <div class="faq-list">
+          <details>
+            <summary>What is Bookmark?</summary>
+            <p>Bookmark is a simple tool that helps you save, organize and share your favourite websites.</p>
+          </details>
+
+          <details>
+            <summary>How can I request a new browser?</summary>
+            <p>Contact our support team with your preferred browser and we'll prioritise it in upcoming releases.</p>
+          </details>
+
+          <details>
+            <summary>Is there a mobile app?</summary>
+            <p>Not yet — we're focusing on browser extensions first. Sign up to be notified when the mobile app launches.</p>
+          </details>
+
+          <details>
+            <summary>What about other Chromium browsers?</summary>
+            <p>We support Chromium-based browsers where possible. Reach out if you'd like a specific one supported sooner.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta container">
+        <h2>35,000+ already joined</h2>
+        <p>Stay up-to-date with what we’re doing and get exclusive early access to new features.</p>
+        <form class="signup" action="#">
+          <label for="email" class="visually-hidden">Email</label>
+          <input id="email" type="email" placeholder="Enter your email address" required>
+          <button class="btn btn-primary" type="submit">Contact Us</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img src="./images/logo-bookmark.svg" alt="Bookmark" class="logo-footer">
+        <div class="socials">
+          <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+        </div>
+      </div>
+
+      <div class="attribution">Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. Coded by <a href="#">Your Name Here</a>.</div>
+    </footer>
+
+    <script>
+      (function(){
+        const btn = document.querySelector('.nav-toggle');
+        const primaryNav = document.getElementById('primary-navigation');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeBtn = document.querySelector('.mobile-close');
+
+        function openMenu(){
+          btn.setAttribute('aria-expanded','true');
+          mobileMenu.classList.add('open');
+          mobileMenu.setAttribute('aria-hidden','false');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu(){
+          btn.setAttribute('aria-expanded','false');
+          mobileMenu.classList.remove('open');
+          mobileMenu.setAttribute('aria-hidden','true');
+          document.body.style.overflow = '';
+        }
+
+        btn.addEventListener('click', ()=>{
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          if(expanded) closeMenu(); else openMenu();
+        });
+
+        if(closeBtn){
+          closeBtn.addEventListener('click', closeMenu);
+        }
+
+        // Close when a mobile link is clicked
+        document.querySelectorAll('.mobile-nav-list a').forEach(a=> a.addEventListener('click', closeMenu));
+
+        // Close on Escape
+        document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeMenu(); });
+      })();
+    </script>
+  </body>
+</html>
